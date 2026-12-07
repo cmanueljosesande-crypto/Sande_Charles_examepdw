@@ -1,0 +1,292 @@
+
+/* ==========================================
+   TECHMOZ INFORMÁTICA
+   FOLHA DE ESTILOS PRINCIPAL
+========================================== */
+
+
+/* 1. CONFIGURAÇÕES GERAIS */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+
+/* 2. CABEÇALHO */
+
+header {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+
+/* 3. MENU DE NAVEGAÇÃO */
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    list-style: none;
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+
+/* 4. CONTEÚDO PRINCIPAL */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #12345a;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #12345a;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+
+/* 5. IMAGENS */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+
+/* 6. LISTAS */
+
+ul {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+
+/* 7. TABELAS */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #12345a;
+    color: white;
+}
+
+
+/* 8. FORMULÁRIOS */
+
+form {
+    display: grid;
+    gap: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #1d568f;
+    border-color: #1d568f;
+}
+
+
+/* 9. BOTÕES */
+
+button {
+    background-color: #12345a;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #1d568f;
+}
+
+
+/* 10. SECÇÃO DE DETALHES DOS SERVIÇOS */
+
+#detalhesServicos {
+    background-color: #eef3f8;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+
+/* 11. FILTRO DE SERVIÇOS */
+
+#filtroServico {
+    max-width: 350px;
+    margin-top: 8px;
+}
+
+
+/* 12. CARTÕES DE SERVIÇOS */
+
+.servico {
+    background-color: #f4f6f9;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.servico h2 {
+    color: #12345a;
+    margin-bottom: 12px;
+}
+
+.servico img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+
+/* 13. LINKS PARA SOLICITAR ORÇAMENTO */
+
+.servico a {
+    display: inline-block;
+    background-color: #12345a;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    margin-top: 12px;
+    transition: background-color 0.3s;
+}
+
+.servico a:hover {
+    background-color: #1d568f;
+}
+
+
+/* 14. MENSAGENS DO FORMULÁRIO */
+
+#mensagemForm {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+/* 15. RODAPÉ */
+
+footer {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+
+/* 16. RESPONSIVIDADE PARA TELEMÓVEIS */
+
+@media screen and (max-width: 600px) {
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    main {
+        width: 95%;
+        padding: 15px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 7px;
+    }
+
+    .servico {
+        padding: 15px;
+    }
+
+}
